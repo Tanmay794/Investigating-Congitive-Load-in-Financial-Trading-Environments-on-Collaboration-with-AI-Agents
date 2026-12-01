@@ -1,6 +1,6 @@
 # Trading Decisions — HTI pilot
 
-A local research app for comparing no advice, a simulated recommendation, and the same recommendation with an explanation. This is the **short feasibility pilot**, not the full 36-trial main study. It needs no internet, external packages, account, or lab sensors.
+A local research app for comparing no advice, a simulated recommendation, and the same recommendation with an explanation. It needs no internet, external packages, account, or lab sensors.
 
 ## Start on the lab laptop
 
